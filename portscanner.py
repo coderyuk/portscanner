@@ -1,9 +1,8 @@
 import concurrent.futures
-import re
 import socket
 
-# target_host = input("enter the target ip:")
-target_host = "192.168.1.37"
+target_host = input("enter the target ip:  ")
+#  this was the test host target_host = "192.168.1.37"
 target_ports = list(range(65535))
 
 
