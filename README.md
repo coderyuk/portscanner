@@ -95,7 +95,7 @@ Two scanning approaches were benchmarked against a local lab target to measure t
 
 Background theory, lab verification, and debugging logs are maintained in the `docs/` directory:
 
-- [`docs/non_blocking_sockets_select_and_poll_in_python.md`](docs/non_blocking_sockets_select_and_poll.md) — Notes on non-blocking TCP sockets, `select`, and `poll`.
+- [`docs/non_blocking_sockets_select_and_poll_in_python.md`](docs/non_blocking_sockets_select_and_poll_in_python.md) — Notes on non-blocking TCP sockets, `select`, and `poll`.
 - [`docs/port_scanner_lab_setup_expected_results.md`](docs/port_scanner_lab_setup_expected_results.md) — Local test lab setup and expected scan output.
 - [`docs/errors.md`](docs/errors.md) — Common errors encountered during development and how they were resolved.
 
