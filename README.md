@@ -1,5 +1,24 @@
 # Python TCP Port Scanner
 
+<!--toc:start-->
+
+- [Python TCP Port Scanner](#python-tcp-port-scanner)
+  - [Features](#features)
+  - [Prerequisites](#prerequisites)
+  - [Installation](#installation)
+  - [Usage](#usage)
+    - [the options feature is yet to be impletemted](#the-options-feature-is-yet-to-be-impletemted)
+    - [Examples](#examples)
+    - [Options](#options)
+  - [Benchmarks](#benchmarks)
+  - [Documentation & Learning Notes](#documentation-learning-notes)
+  - [Project Structure](#project-structure)
+  - [License](#license)
+  - [Author](#author)
+  - [future scope and implementations](#future-scope-and-implementations)
+
+<!--toc:end-->
+
 A fast, multithreaded TCP port scanner written in Python using standard library sockets. Built to explore low-level TCP networking, concurrency models, timeout handling, and performance benchmarking in a controlled lab environment.
 
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)
@@ -76,7 +95,7 @@ Two scanning approaches were benchmarked against a local lab target to measure t
 
 Background theory, lab verification, and debugging logs are maintained in the `docs/` directory:
 
-- [`docs/non_blocking_sockets_select_and_poll.md`](docs/non_blocking_sockets_select_and_poll.md) — Notes on non-blocking TCP sockets, `select`, and `poll`.
+- [`docs/non_blocking_sockets_select_and_poll_in_python.md`](docs/non_blocking_sockets_select_and_poll.md) — Notes on non-blocking TCP sockets, `select`, and `poll`.
 - [`docs/port_scanner_lab_setup_expected_results.md`](docs/port_scanner_lab_setup_expected_results.md) — Local test lab setup and expected scan output.
 - [`docs/errors.md`](docs/errors.md) — Common errors encountered during development and how they were resolved.
 
@@ -97,7 +116,7 @@ portscanner/
 
 ## License
 
-This project is licensed under the MIT License. See the [`LICENSE`](LICENSE) file for details.
+This project is licensed under the MIT License.
 
 ## Author
 
