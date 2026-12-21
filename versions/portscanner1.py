@@ -15,8 +15,9 @@ while target_port < 65536:
         #    print("[-] Connection refused: no server is listening on that port.")
         pass
     except TimeoutError:
-        #    print("[-] Connection timed out: host unreachable or filtered by firewall.")
-        pass
+        print(
+            f"{target_port} Connection timed out: host unreachable or filtered by firewall."
+        )
     finally:
         client.close()
     target_port += 1
